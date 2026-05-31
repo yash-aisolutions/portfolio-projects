@@ -10,42 +10,44 @@ Priority Drift is a privacy-first life-balance tracker that helps users notice w
 
 It is designed for ambitious students and young professionals who feel constantly behind and are unintentionally sacrificing health, relationships, rest, and meaning to keep up.
 
+> Close the day. See your week.
+>
+> Not a planner. Not a tracker. An off-ramp.
+
 ## Problem
 
 Most productivity apps help users do more. Priority Drift explores a different question:
 
 > Is your actual week matching the life you say you want?
 
-The app helps users define what matters, plan a realistic week, check in daily, see priority drift, and reset gently without guilt.
+The app helps users close the workday, capture where their attention actually went, and review the week gently without guilt.
 
 ## MVP1 Goal
 
 Prove the core loop:
 
-1. User defines what matters.
-2. User plans a realistic week.
-3. User checks in daily.
-4. App shows drift patterns.
-5. User receives a kind nudge.
-6. User returns for a second weekly reset.
+1. User sets one thing they want to protect this week.
+2. User completes a 30-second evening close ritual.
+3. App aggregates where attention went during the week.
+4. Sunday review tells the week as a short story.
+5. User chooses one thing to protect next week.
 
 The most important MVP1 metric is:
 
-> Percentage of users who complete a second weekly plan.
+> Percentage of users who complete a second Sunday review.
 
 ## MVP Scope
 
-- Onboarding priority survey.
+- Onboarding under 3 minutes.
 - Life domain setup.
-- Weekly planning flow.
-- Daily check-in.
-- Priority drift dashboard.
-- Gentle "thread" streaks.
-- Basic badges.
-- Motivational messages.
-- Weekly review.
+- One weekly protection intention.
+- Daily close ritual with three prompts.
+- Sunday story review.
+- Simple weekly attention visual.
+- Optional weekly AI reflection.
 - Local-first data storage.
-- Fake-data public demo.
+- Export/import JSON.
+- Delete-all-data control.
 
 ## Out Of Scope For MVP
 
@@ -55,6 +57,9 @@ The most important MVP1 metric is:
 - Social network.
 - Wearable integrations.
 - Complex task management.
+- Mood or energy tracking.
+- Visible drift score.
+- Badges, leaderboards, or streak shame.
 - Therapy or mental-health claims.
 
 ## Tech Stack
@@ -81,14 +86,17 @@ Later:
 - [ ] Product definition.
 - [ ] App shell.
 - [ ] Local-first data model.
-- [ ] Onboarding priority survey.
-- [ ] Weekly planning flow.
-- [ ] Daily check-in.
-- [ ] Drift score calculation.
-- [ ] Dashboard charts.
-- [ ] Badges and motivational messages.
-- [ ] Public demo with fake data.
+- [ ] Onboarding domain picker.
+- [ ] Daily close ritual.
+- [ ] Weekly aggregation.
+- [ ] Sunday story review.
+- [ ] Optional AI weekly summary.
+- [ ] Export/import/delete data.
 - [ ] User test with 5-10 people.
+
+## Canonical Spec
+
+The locked MVP1 source of truth lives in [docs/source-of-truth.md](./docs/source-of-truth.md).
 
 ## LinkedIn Story
 
@@ -97,4 +105,3 @@ This project explores how to build a reflective productivity app without turning
 Core design challenge:
 
 > Make behavioral drift visible without turning self-reflection into surveillance.
-
